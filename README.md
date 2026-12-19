@@ -1,2 +1,2 @@
 # How can I use the template?
-- First, download the .zip file, then extract it and put the data.unity3d in overlay > assets > bin > Data. Also change the name and author in the sbapack.json file. And when you are done, rename the file from .zip to .sbapack.
+- First, download the .zip file, then extract it and put the data.unity3d in overlay > assets > bin > Data. Also change the name and author in the sbapack.json file. And when you are done, rename the file from .zip to .sbapack
